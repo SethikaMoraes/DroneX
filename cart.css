@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Madimi+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+
+.header nav {
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links ul {
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.links ul li {
+    list-style: none;
+    display: flex;
+    margin-left: 70px;
+    margin-top: 27px;
+    font-size: 20px;
+    align-items: center;
+}
+
+.links ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: "Madimi One", sans-serif;
+    transition: 0.4s ease-in-out;
+    align-content: center;
+
+}
+
+.links ul li a:hover {
+    color: #FAC700;
+}
+
+.icons ul {
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons ul li {
+    list-style: none;
+    display: flex;
+    margin-left: 0px;
+    margin-right: 40px;
+    margin-top: 10px;
+    font-size: 38px;
+}
+
+.icons ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: "Madimi One", sans-serif;
+    transition: 0.4s ease-in-out;
+    align-content: center;
+
+}
+
+.icons ul li a:hover {
+    color: #FAC700;
+}
+
+.logo {
+    position: relative;
+    width: auto;
+    height: 50px;
+    font-family: "Madimi One", sans-serif;
+    font-size: 60px;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 18px;
+}
+
+/* Basic styling for the cart container */
+.cart-container {
+    width: 80%;
+    margin: 120px;
+    margin-top: 60px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    font-family: "Madimi One", sans-serif;
+    border-radius: 10px;
+}
+
+/* Styling for individual product items */
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.product-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.product-details {
+    flex-grow: 1;
+}
+
+.product-price {
+    font-weight: bold;
+}
+
+/* Styling for the checkout button */
+.checkout-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 80%;
+    font-family: "Madimi One", sans-serif;
+}
+
+.remove-btn{
+    color: black;
+    font-family: "Madimi One", sans-serif;
+    font-size: 14px;
+    background-color: #FAC700;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+
+}
+.cart-total {
+    margin-top: 20px;
+    text-align: right;
+    font-weight: bolder;
+}
+
+.cart-total table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-total td {
+    padding: 10px;
+    font-size: 18px;
+}
+
+.cart-total tr td:first-child {
+    text-align: left; 
+}
+
+.cart-total tr td:last-child {
+    text-align: right; 
+}

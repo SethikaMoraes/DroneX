@@ -1,0 +1,73 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Madimi+One&display=swap');
+body {
+    background: url('payment.jpg');
+    background-size:cover ;
+    margin: 0;
+    padding: 0;
+    font-family: "Madimi One", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.payment-container {
+    font-family: "Madimi One", sans-serif;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    max-height: 500px;
+
+    text-align: center;
+}
+
+.payment-container h1 {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 13px;
+    transition: border-color 0.3s;
+    font-family: "Madimi One", sans-serif;
+}
+
+.form-group input:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #FAC700;
+    border: none;
+    border-radius: 5px;
+    color: black;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: "Madimi One", sans-serif;
+}

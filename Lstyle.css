@@ -1,0 +1,191 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Madimi+One&display=swap');
+
+body {
+	background-image: url(bg2.png);
+	background-size: cover;
+	font-family: "Madimi One", sans-serif;
+}
+
+header nav {
+
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	padding: 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	z-index: 99;
+ }
+ 
+ .links ul {
+	float: left;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+ }
+ 
+ .links ul li {
+	list-style: none;
+	display: flex;
+	margin-left: 70px;
+	margin-top: 27px;
+	font-size: 20px;
+	align-items: center;
+ }
+ 
+ .links ul li a {
+	text-decoration: none;
+	color: black;
+	font-family: "Madimi One", sans-serif;
+	transition: 0.4s ease-in-out;
+	align-content: center;
+ 
+ }
+ 
+ .links ul li a:hover {
+	color: #FAC700;
+ }
+ 
+ .icons ul {
+	float: right;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+ }
+ 
+ .icons ul li {
+	list-style: none;
+	display: flex;
+	margin-left: 0px;
+	margin-right: 40px;
+	margin-top: 10px;
+	font-size: 38px;
+ }
+ 
+ .icons ul li a {
+	text-decoration: none;
+	color: black;
+	font-family: "Madimi One", sans-serif;
+	transition: 0.4s ease-in-out;
+	align-content: center;
+ 
+ }
+ 
+ .icons ul li a:hover {
+	color: #FAC700;
+ }
+ 
+ .logo {
+	position: relative;
+	width: auto;
+	height: 50px;
+	font-family: "Madimi One", sans-serif;
+	font-size: 60px;
+	color: #000000;
+	text-decoration: none;
+	font-weight: 600;
+	cursor: pointer;
+	margin-left: 18px;
+ }
+
+.signup-box {
+	width: 350px;
+	height: 530px;
+	margin: auto;
+	border-radius: 8px;
+	color: black;
+	border-color: white;
+	backdrop-filter: blur(150px);
+	animation: fade-in 0.5s;
+	margin-top: 100px;
+	font-family: "Madimi One", sans-serif;
+}
+
+.signin-box {
+	width: 350px;
+	height: 350px;
+	margin: auto;
+	border-radius: 8px;
+	color: black;
+	border-color: white;
+	backdrop-filter: blur(100px);
+	animation: fade-in 0.5s;
+	margin-top: 200px;
+	font-family: "Madimi One", sans-serif;
+
+}
+
+
+h1 {
+	text-align: center;
+	padding-top: 15px;
+}
+
+form {
+	width: 300px;
+	margin-left: 20px;
+}
+
+form label {
+	display: flex;
+	margin-top: 20px;
+	font-size: 18px;
+
+}
+
+form input {
+	width: 100%;
+	padding: 7px;
+	border: none;
+	border: 1px solid gray;
+	border-radius: 6px;
+	outline: none;
+}
+
+input[type="submit"] {
+	width: 320px;
+	height: 35px;
+	margin-top: 10px;
+	border: none;
+	background-color: #FFFFFF;
+	color: black;
+	font-size: 18px;
+	font-family: "Madimi One", sans-serif;
+
+}
+
+p {
+	text-align: center;
+	padding-top: 20px;
+	font-size: 15px;
+	font-family: "Madimi One", sans-serif;
+}
+
+.newacc {
+	text-align: center;
+	color: black;
+	font-size: 16px;
+	margin-top: -5px;
+}
+
+.newacc a {
+	color: dodgerblue;
+}
+
+.lost {
+	text-align: right;
+	margin-right: 15px;
+	color: black;
+	font-size: 16px;
+	margin-top: -30px;
+}
+
+.rem {
+	color: black;
+	margin-left: 16px;
+	margin-top: 8px;
+	font-family: "Madimi One", sans-serif;
+}

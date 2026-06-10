@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Madimi+One&display=swap');
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: #FFFFFF;
+    font-family: 'Madimi One', sans-serif;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.header nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+.links ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.links ul li {
+    list-style: none;
+    margin-left: 70px;
+    font-size: 20px;
+    align-items: center;
+}
+
+.links ul li a {
+    text-decoration: none;
+    color: black;
+    transition: 0.4s ease-in-out;
+}
+
+.links ul li a:hover {
+    color: #FAC700;
+}
+
+.icons ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons ul li {
+    list-style: none;
+    margin: 0 20px;
+    font-size: 38px;
+}
+
+.icons ul li a {
+    text-decoration: none;
+    color: black;
+    transition: 0.4s ease-in-out;
+}
+
+.icons ul li a:hover {
+    color: #FAC700;
+}
+
+.logo {
+    font-size: 60px;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.checkout-form {
+    background-color: #fff;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 900px;
+    text-align: center;
+    margin-left: 20%;
+}
+
+.checkout-form h2 {
+    margin-bottom: 20px;
+    border-radius: 10px;
+
+}
+
+.checkout-form input[type="text"], 
+.checkout-form input[type="email"], 
+.checkout-form input[type="tel"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid black;
+    border-radius:10px;
+    font-family:'Madimi One', sans-serif ;
+}
+
+.checkout-form button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color:#007bff;
+    color: black;
+    font-size:  18x;
+    cursor: pointer;
+    font-family:'Madimi One', sans-serif ;
+}
+.btn {
+    font-family:  "Madimi One", sans-serif;
+    background-color: #FAC700;
+    border-radius:5px;
+    font-size:24px;
+    font-weight:bold;
+}
+.checkout-form .p{
+    font-size: 50px;
+}
+
+/* footer */
+footer {
+    background-color: #111;
+    margin-top: 105px;
+}
+
+.footerContainer {
+    width: 100%;
+    padding: 70px 20px;
+}
+
+.socialIcons {
+    display: flex;
+    justify-content: center;
+}
+
+.socialIcons a {
+    text-decoration: none;
+    padding: 10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50%;
+}
+
+.socialIcons a i {
+    font-size: 2em;
+    color: black;
+}
+
+.socialIcons a:hover {
+    background-color: #111;
+    transition: 0.5s;
+}
+
+.socialIcons a:hover i {
+    color: white;
+    transition: 0.5s;
+}
+
+.footerNav {
+    margin: 30px 0;
+    font-family: "Madimi One", sans-serif;
+}
+
+.footerNav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+
+.footerNav ul li a {
+    color: white;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.footerNav ul li a:hover {
+    opacity: 1;
+}
+
+.footerBottom {
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+
+.footerBottom p {
+    color: white;
+    font-family: "Madimi One", sans-serif;
+}
+
+.designer {
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0px 5px;
+}
